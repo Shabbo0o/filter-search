@@ -1,5 +1,3 @@
-
-
 // ====== Higher-order functions ======
 export function hasOutOfStock(items) {
     return items.some(item => !item.inStock);
